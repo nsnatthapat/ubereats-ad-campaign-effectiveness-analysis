@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/anaconda3/bin/python3 -c \"import pandas; print\\(''''ok''''\\)\")",
+      "Bash(/opt/anaconda3/envs/*/bin/python3)",
+      "Bash(-c \"import pandas; print\\(''''ok''''\\)\")"
+    ]
+  }
+}
